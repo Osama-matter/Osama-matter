@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="82" viewBox="0 0 720 82">
+  <text x="360" y="24" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="600" letter-spacing="3.5" fill="#525252">WHO I AM</text>
+  <text x="360" y="56" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="5" fill="#0A0A0A">ABOUT ME</text>
+  <line x1="0" y1="72" x2="720" y2="72" stroke="#E5E5E5" stroke-width="1.5"/>
+  <rect x="300" y="70" width="120" height="3.5" rx="1.75" fill="#FF6A13">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
